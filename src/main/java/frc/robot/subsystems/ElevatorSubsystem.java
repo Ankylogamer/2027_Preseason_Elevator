@@ -43,7 +43,7 @@ public class ElevatorSubsystem extends SubsystemBase {
     public static double GetHeight(double beltFeed) {
         beltFeed += centerWidth; // add the initial feed from left
         beltFeed += centerWidth; // add the inital feed from right
-        double height = Math.sqrt((beltFeed * beltFeed) / 4 - (centerWidth * centerWidth));
+        double height = (beltFeed) / 2;
         if (!Double.isNaN(height)) { // not too low
             if (height > maxHeight) {
                 return Double.NaN;

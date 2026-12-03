@@ -66,7 +66,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     config
         .encoder
         .positionConversionFactor(
-            2 * Math.PI / ElevatorSubsystem.motorReduction) // Rotor Rotations -> Wheel Radians
+            2 * Math.PI / ElevatorSubsystem.motorReduction) // motor Rotations -> Wheel Radians
         .velocityConversionFactor(
             (2 * Math.PI) / 60.0 / ElevatorSubsystem.motorReduction) // Rotor RPM -> Wheel Rad/Sec
         .uvwMeasurementPeriod(10)
